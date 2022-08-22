@@ -1,24 +1,26 @@
 There are three main selector types:
 
-**Type selectors**
+#### Type selectors
 ```css
 div
 p
 span
 ```
-**Class selectors**
+#### Class selectors
 ```css
 .myclass
 ```
-**And id selectors**
+#### ID selectors
 ```css
 #myid
 ```
-Aditionally, there are **combined selectors**
+Additionally, there are:
+#### Combined selectors
 ```css
 section cls1 p.cls2 span#id1
 ```
-And **universal selectors**
+And
+#### Universal selectors
 ```css
 *
 ```
