@@ -1,18 +1,18 @@
-#### Type selectors
+### Type selectors
 ```css
 div
 p
 span
 ```
-#### Class selectors
+### Class selectors
 ```css
 .myclass
 ```
-#### ID selectors
+### ID selectors
 ```css
 #myid
 ```
-#### Combined selectors
+### Combined selectors
 ```css
 section cls1 p.cls2 span#id1
 ```
@@ -24,7 +24,7 @@ In the above case, the only elements being affected would be `<span>`s with an i
     </div>
 </section>
 ```
-#### Universal selectors
+### Universal selectors
 ```css
 *
 ```
