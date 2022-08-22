@@ -1,1 +1,2 @@
-Each browser applies some basic styling to HTML. To get rid of it, we need to initially reset the styles at the beginning of our CSS. One of the common style resets is [Eric Meyer's reset](https://meyerweb.com/eric/tools/css/reset/).
+Each browser applies some basic styling to HTML. To get rid of it, we need to initially reset the styles at the beginning of our CSS. Below are some common resets:
+### [Eric Meyer's reset](https://meyerweb.com/eric/tools/css/reset/).
