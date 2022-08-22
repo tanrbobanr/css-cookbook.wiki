@@ -4,4 +4,5 @@ This cookbook is broken up into multiple sections. They can be navigated to usin
 - [Colors]()
 - [Lengths]()
 - [Box Model]()
-- [Pseudo Elements & Classes]()
+- [Pseudo-Elements]()
+- [Pseudo-Classes]()
