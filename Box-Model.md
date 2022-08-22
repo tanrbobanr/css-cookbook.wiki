@@ -79,9 +79,9 @@
 **Sizing keywords for specific browsers:**
 ```css
 {
-    -webkit-box-sizing: siz /* Chrome and Safari */
-       -moz-box-sizing: siz /* Firefox */
-        -ms-box-sizing: siz /* Internet Explorer */
-            box-sizing: siz
+    -webkit-box-sizing: siz; /* Chrome and Safari */
+       -moz-box-sizing: siz; /* Firefox */
+        -ms-box-sizing: siz; /* Internet Explorer */
+            box-sizing: siz;
 }
 ```
