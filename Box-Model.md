@@ -68,15 +68,6 @@
 }
 ```
 ### Box Sizing
-**Sizing keywords for specific browsers:**
-```css
-{
-    -webkit-box-sizing: <content-box|padding-box|border-box> /* Chrome and Safari */
-       -moz-box-sizing: <content-box|padding-box|border-box> /* Firefox */
-        -ms-box-sizing: <content-box|padding-box|border-box> /* Internet Explorer */
-            box-sizing: <content-box|padding-box|border-box>
-}
-```
 **Sizing options:**
 - `content-box`
     The default box sizing.
@@ -84,3 +75,13 @@
     Includes padding within the width/height. Should not be used.
 - `border-box`
     Includes the border and padding within the width/height. Generally the best option, as it makes calculations a bit easier (if we want our element to be 400 pixels wide, it will remain 400 pixels wide no matter our border or padding sizes).
+
+**Sizing keywords for specific browsers:**
+```css
+{
+    -webkit-box-sizing: siz /* Chrome and Safari */
+       -moz-box-sizing: siz /* Firefox */
+        -ms-box-sizing: siz /* Internet Explorer */
+            box-sizing: siz
+}
+```
