@@ -77,6 +77,7 @@
             box-sizing: <content-box|padding-box|border-box>
 }
 ```
+**Sizing options:**
 - `content-box`
     The default box sizing.
 - `padding-box`
