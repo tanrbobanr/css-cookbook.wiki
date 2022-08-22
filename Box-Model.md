@@ -25,8 +25,8 @@
 ### Width & Height
 ```css
 {
-    width  : <len>;
-    height : <len>;
+    width  : len;
+    height : len;
 }
 ```
 ### Margins & Padding
