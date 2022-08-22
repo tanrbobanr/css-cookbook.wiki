@@ -25,9 +25,9 @@
 Most elements are displayed on a *new line* when they are rendered. This is the `block` display, which allows for all box properties to be used. There is also `inline`, which is displayed right next to the previous element (not on a new line). `inline-block` is like `inline`, but allows for box properties to be used.
 ```css
 {
-    display: block
-    display: inline
-    display: inline-block
+    display: block;
+    display: inline;
+    display: inline-block;
 }
 ```
 
