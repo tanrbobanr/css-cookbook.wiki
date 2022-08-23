@@ -36,8 +36,17 @@ Can be set with the `font-variant` property.
 normal|small-caps|inherit
 ```
 
+### Font weight
+```yaml
+generic : normal // same as 400
+        : bold // same as 700
+        : lighter
+        : bolder
+
+{INT 1:1000}|generic
+
 ### `font` (property)
 The font can be set using the CSS shorthand property `font` and can be used to set multiple font properties with a single line.
 ```yaml
-[{style},{variant},{weight},{strength},] {size}[/{height}],{family}
+[ {style}||{variant}||{weight}||{stretch}]? {size} [/{line-height}]? {family}
 ```
