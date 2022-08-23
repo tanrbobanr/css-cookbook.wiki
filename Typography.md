@@ -43,13 +43,13 @@ generic : normal // same as 400
         : lighter
         : bolder
 
-{INT 1:1000}|generic
+{INT 1:1000 incl}|generic
 ```
 
 ### font
 The font can be set using the CSS shorthand property `font` and can be used to set multiple font properties with a single line.
 ```jq
-[ {style}||{variant}||{weight}||{stretch}]? {size} [/{line-height}]? {family} *[,{family}]?
+[ {style}||{variant}||{weight}||{stretch}]? {size} [/{line_height}]? {family} *[,{family}]?
 ```
 ### text-align
 ```jq
