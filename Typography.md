@@ -4,7 +4,19 @@ Coloring text can simply be done using the `color` property and takes any standa
 ### Font Family
 Can be set with the `font-family` property.
 ```yaml
-generic : serif|sans-serif|monospace|cursive|fantasy|system-ui|ui-serif|ui-sans-serif|ui-monospace|ui-rounded|emoji|math|fangsong
+generic : serif
+        : sans-serif
+        : monospace
+        : cursive
+        : fantasy
+        : system-ui
+        : ui-serif
+        : ui-sans-serif
+        : ui-monospace
+        : ui-rounded
+        : emoji
+        : math
+        : fangsong
 
 {name}|generic [,*{name}|generic]
 ```
