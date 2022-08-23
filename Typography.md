@@ -3,7 +3,7 @@ Coloring text can simply be done using the `color` property and takes any standa
 
 ### font-family
 Can be set with the `font-family` property.
-```yaml
+```jq
 generic : serif
         : sans-serif
         : monospace
@@ -26,18 +26,18 @@ Can be set with the `font-size` property and uses length values.
 
 ### font-style
 Can be set with the `font-style` property.
-```yaml
+```jq
 normal|italic|oblique[ {degree}]
 ```
 
 ### font-variant
 Can be set with the `font-variant` property.
-```yaml
+```jq
 normal|small-caps|inherit
 ```
 
 ### font-weight
-```yaml
+```jq
 generic : normal // same as 400
         : bold // same as 700
         : lighter
@@ -48,41 +48,41 @@ generic : normal // same as 400
 
 ### font
 The font can be set using the CSS shorthand property `font` and can be used to set multiple font properties with a single line.
-```yaml
+```jq
 [ {style}||{variant}||{weight}||{stretch}]? {size} [/{line-height}]? {family} *[,{family}]?
 ```
 ### text-align
-```yaml
+```jq
 left|right|center|justify|inherit
 ```
 
 ### text-decoration
-```yaml
+```jq
 none|underline|overline|line-trhough|inherit
 ```
 
 ### text-indent
-```yaml
+```jq
 {LEN}
 ```
 
 ### text-shadow
-```yaml
+```jq
 {LEN horizontal-offset} {LEN vertical-offset} {LEN blur-radius} {CLR}
 ```
 
 ### text-transform
-```yaml
+```jq
 none|capitalize|uppercase|lowercase|inherit
 ```
 
 ### letter-spacing
-```yaml
+```jq
 {LEN}
 ```
 
 ### word-spacing
-```yaml
+```jq
 {LEN}
 ```
 
