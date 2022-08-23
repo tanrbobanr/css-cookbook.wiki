@@ -27,7 +27,7 @@ Can be set with the `font-size` property and uses length values.
 ### font-style
 Can be set with the `font-style` property.
 ```jq
-normal|italic|oblique[ {degree}]
+normal|italic|oblique[ {degree}]?
 ```
 
 ### font-variant
