@@ -29,4 +29,8 @@ or
 ```
 So long as there is no spaces between the end of one inline block element and the beginning of another.
 ### `position` property
-By default, the `position` property is set to `static`. We can instead set it to `relative` or `absolute` to edit its position. By setting it to `relative`, elements will flow around the original position as usual, but will be rendered by the offset (which is in the same syntax as the box model; that is, `top`, `right`, `bottom` and `left`).
+By default, the `position` property is set to `static`. We can instead set it to `relative` or `absolute` to edit its position.
+
+By setting it to `relative`, elements will flow around the original position as usual, but position of what is rendered will be offset (which is in the same syntax as the box model; that is, `top`, `right`, `bottom` and `left`).
+
+By setting it to `absolute`, the element will not appear in the normal flow of the document, and the original space and position of the element will not be preserved. Absolutely positioned elements are moved in relation to their closest relatively positioned parent element. If one is not found, it is moved in relation to the `body` element instead.
