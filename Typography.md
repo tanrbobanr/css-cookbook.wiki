@@ -59,6 +59,7 @@ left|right|center|justify|inherit
 ### text-decoration
 ```yaml
 none|underline|overline|line-trhough|inherit
+```
 
 ### text-indent
 ```yaml
@@ -69,3 +70,21 @@ none|underline|overline|line-trhough|inherit
 ```yaml
 {LEN horizontal-offset} {LEN vertical-offset} {LEN blur-radius} {CLR}
 ```
+
+### text-transform
+```yaml
+none|capitalize|uppercase|lowercase|inherit
+```
+
+### letter-spacing
+```yaml
+{LEN}
+```
+
+### word-spacing
+```yaml
+{LEN}
+```
+
+### Custom Fonts
+Can be added using the `@font-face` at-rule, or more easily by going [here](https://fonts.google.com/), choosing a font, and adding the `<link>` to your `head` element.
