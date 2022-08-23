@@ -18,7 +18,7 @@ generic : serif
         : math
         : fangsong
 
-{name}|generic *[,{name}|generic]
+{name}|generic *[,{name}|generic]?
 ```
 
 ### font-size
@@ -68,7 +68,7 @@ none|underline|overline|line-trhough|inherit
 
 ### text-shadow
 ```jq
-{LEN horizontal-offset} {LEN vertical-offset} {LEN blur-radius} {CLR}
+{LEN horizontal_offset} {LEN vertical_offset} {LEN blur_radius} {CLR}
 ```
 
 ### text-transform
