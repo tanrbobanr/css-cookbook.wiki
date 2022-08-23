@@ -18,7 +18,7 @@ generic : serif
         : math
         : fangsong
 
-{name}|generic *[,{name}|generic]?
+{name}|generic [,{name}|generic]*?
 ```
 
 ### font-size
