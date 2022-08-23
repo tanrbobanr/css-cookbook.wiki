@@ -39,5 +39,5 @@ normal|small-caps|inherit
 ### `font` (property)
 The font can be set using the CSS shorthand property `font` and can be used to set multiple font properties with a single line.
 ```yaml
-[{style},{variant},{weight},{strength},]{size}[/{height}],{family}
+[{style},{variant},{weight},{strength},] {size}[/{height}],{family}
 ```
