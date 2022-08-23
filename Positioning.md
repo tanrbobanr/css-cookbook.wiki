@@ -9,3 +9,22 @@ If we want more than two columns, all elements that you want to have side-by-sid
 In order to return the page back to its natural flow after some floated elements, we use the `clear` property. It has three values, `left`, `right` and `both`. `left` will clear left floats, `right` will clear right floats, and `both` will clear both left and right floats.
 ### Clearfix
 Clearfix, or `cf`, is a way of clearing floats dynamically. More information can be found in the `Containing Floats` section [here](https://learn.shayhowe.com/html-css/positioning-content/).
+### Inline block
+You can also use inline-block to position elements, by setting `display` to `inline-block` and messing with the widths. By default, there is a whitespace between each inline block. To remove this, you can do the following:
+```html
+<section>
+...
+</section><!--
+--><section>
+...
+</section>
+```
+or
+```html
+<section>
+...
+</section><section>
+...
+</section>
+```
+So long as there is no spaces between the end of one inline block element and the beginning of another.
