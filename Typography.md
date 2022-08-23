@@ -44,7 +44,7 @@ generic : normal // same as 400
         : bolder
 
 {INT 1:1000}|generic
-
+```
 ### `font` (property)
 The font can be set using the CSS shorthand property `font` and can be used to set multiple font properties with a single line.
 ```yaml
