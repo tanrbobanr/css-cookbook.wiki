@@ -1,7 +1,7 @@
-### Color
+### color
 Coloring text can simply be done using the `color` property and takes any standard color value.
 
-### Font Family
+### font-family
 Can be set with the `font-family` property.
 ```yaml
 generic : serif
@@ -21,22 +21,22 @@ generic : serif
 {name}|generic *[,{name}|generic]
 ```
 
-### Font size
+### font-size
 Can be set with the `font-size` property and uses length values.
 
-### Font style
+### font-style
 Can be set with the `font-style` property.
 ```yaml
 normal|italic|oblique[ {degree}]
 ```
 
-### Font variant
+### font-variant
 Can be set with the `font-variant` property.
 ```yaml
 normal|small-caps|inherit
 ```
 
-### Font weight
+### font-weight
 ```yaml
 generic : normal // same as 400
         : bold // same as 700
@@ -45,8 +45,27 @@ generic : normal // same as 400
 
 {INT 1:1000}|generic
 ```
-### `font` (property)
+
+### font
 The font can be set using the CSS shorthand property `font` and can be used to set multiple font properties with a single line.
 ```yaml
 [ {style}||{variant}||{weight}||{stretch}]? {size} [/{line-height}]? {family} *[,{family}]?
+```
+### text-align
+```yaml
+left|right|center|justify|inherit
+```
+
+### text-decoration
+```yaml
+none|underline|overline|line-trhough|inherit
+
+### text-indent
+```yaml
+{LEN}
+```
+
+### text-shadow
+```yaml
+{LEN horizontal-offset} {LEN vertical-offset} {LEN blur-radius} {CLR}
 ```
