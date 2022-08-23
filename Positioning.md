@@ -5,3 +5,7 @@ Below are the valid options for floats:
 2. `right`
 
 If we want more than two columns, all elements that you want to have side-by-side should be floated to the same side, and have their widths account for that.
+### Clearing Floats
+In order to return the page back to its natural flow after some floated elements, we use the `clear` property. It has three values, `left`, `right` and `both`. `left` will clear left floats, `right` will clear right floats, and `both` will clear both left and right floats.
+### Clearfix
+Clearfix, or `cf`, is a way of clearing floats dynamically. More information can be found in the `Containing Floats` section [here](https://learn.shayhowe.com/html-css/positioning-content/).
