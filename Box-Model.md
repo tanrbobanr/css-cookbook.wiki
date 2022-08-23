@@ -73,7 +73,7 @@ Most elements are displayed on a *new line* when they are rendered. This is the 
     border-radius          : len;
     border-radius          : toplft_btmrgt_len toprgt_btmlft_len;
     border-radius          : toplft_len toprgt_len btmrgt_len btmlft_len;
-    border-<corner>-radius : len;
+    border-[corner]-radius : len;
 }
 ```
 ### Box Sizing
