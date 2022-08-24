@@ -181,5 +181,5 @@ type LENGTH : {INT}px|PERC|{INT}em
 }
 ```
 ```jq
-linear-gradient([,to [right|left] [top|bottom]?]? [,COLOR LENGTH?]*2+)
+[-webkit-|-moz-|-ms-]?linear-gradient([,to [right|left] [top|bottom]?]? [,COLOR LENGTH?]*2+)
 ```
