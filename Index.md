@@ -171,7 +171,7 @@ type COLOR : KeywordColor|{HEX 6 dig}|<rgb(>{RGB}<)>|<rgba(>{RGB}<,>{A}<)>|<hsl(
 ```
 ### Length
 ```jq
-type LENGTH : {INT}px|PERC|{INT}em
+type LENGTH : {INT}<px>|PERC|{INT}<em>
 ```
 # Properties
 ### linear-gradient
@@ -181,5 +181,5 @@ type LENGTH : {INT}px|PERC|{INT}em
 }
 ```
 ```jq
-[-webkit-|-moz-|-ms-]?linear-gradient([,to [right|left] [top|bottom]?]? [,COLOR LENGTH?]*2+)
+[:-webkit-|-moz-|-ms-:1]?<linear-gradient(>[,<to> [<right>|<left>] [<top>|<bottom>]?]? [,COLOR LENGTH?]:2><)>
 ```
