@@ -167,7 +167,7 @@ ColorKeyword : black
 type RGB : {INT 0-255 incl}, {INT 0-255 incl}, {INT 0-255 incl}
 type A : {FLOAT 0-1 incl}
 type HSL : {INT 0-360 incl}, PERC, PERC
-type COLOR : KeywordColor|{HEX 6 dig}|/rgb(/{RGB}/)/|/rgba(/{RGB}/, /{A}/)/|/hsl(/{HSL}/)/|/hsla(/{HSL}/, /{A}/)/
+type COLOR : KeywordColor|{HEX 6 dig}|<rgb(>{RGB}<)>|<rgba(>{RGB}<,>{A}<)>|<hsl(>{HSL}<)>|<hsla(>{HSL}<,>{A}<)>
 ```
 ### Length
 ```jq
